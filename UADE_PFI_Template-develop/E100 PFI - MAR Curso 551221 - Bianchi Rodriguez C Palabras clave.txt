@@ -1,0 +1,14 @@
+PALABRAS CLAVE — INFRAEYE: MONITOREO Y OPTIMIZACIÓN CLOUD
+Bianchi Canelo, Máximo · Rodriguez Costantini, Ignacio — UADE 2026
+
+=== Palabras clave (español) ===
+
+computación en la nube; optimización de costos; FinOps; detección de anomalías; Isolation Forest; Infraestructura como Código; Terraform; Huawei Cloud; aprendizaje automático no supervisado
+
+=== Keywords (english) ===
+
+cloud computing; cost optimization; FinOps; anomaly detection; Isolation Forest; Infrastructure as Code; Terraform; Huawei Cloud; unsupervised machine learning
+
+=== Términos adicionales relacionados con el contenido de la tesis ===
+
+redimensionamiento (rightsizing); monitoreo de infraestructura cloud; observabilidad; recomendaciones explicables; ahorro determinístico; Alibaba Cluster Trace 2018; evaluación económica (VAN/TIR); modelo SaaS; Huawei Cloud ECS; aprobación humana de cambios
