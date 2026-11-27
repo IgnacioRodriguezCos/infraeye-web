@@ -1321,6 +1321,51 @@ La estrategia comercial acompaña este posicionamiento mediante un modelo de dis
 
 La estrategia propuesta no busca competir por amplitud de funcionalidades frente a las grandes plataformas de observabilidad, sino por la especialización en un problema concreto: la optimización inteligente del dimensionamiento de recursos cloud. La combinación de aprendizaje automático, generación de recomendaciones sobre Infraestructura como Código, ausencia de agentes de terceros y un modelo comercial de baja barrera de entrada constituye una propuesta de valor diferenciada que permite posicionar a la solución como una alternativa innovadora dentro del mercado de herramientas para la administración y optimización de infraestructuras cloud.
 
+\subsection{Branding e identidad visual}
+
+El nombre del producto, InfraEye, resulta de la composición de \emph{infrastructure} y \emph{eye} (ojo, en inglés). La metáfora central está contenida en el propio nombre: la visión que revela lo oculto, es decir, el desperdicio escondido en los servidores que no resulta visible a simple vista para el administrador. El nombre comunica la función esencial de la plataforma, observar la infraestructura y señalar lo que no se ve, es breve, pronunciable en los idiomas del mercado objetivo y se traslada sin ambigüedad a dominios web y repositorios. La personalidad de marca definida en el brief de diseño, un asistente inteligente pero cercano que muestra la evidencia y no un oráculo autónomo, es coherente con el principio de aprobación humana que rige el diseño de la solución: el ojo transmite conocimiento protector, no vigilancia.
+
+El isotipo (Figura \ref{fig:logo}) sintetiza esa metáfora: sobre un círculo de fondo navy se disponen bloques redondeados en los tres tonos de la paleta verde de la marca, que evocan la infraestructura, y a la derecha un ojo formado por un anillo de menta con pupila navy que observa esos bloques. El conjunto comunica en una sola imagen la propuesta de valor: una plataforma que mira la infraestructura y detecta lo que el administrador no ve. El logo posee versiones con texto para fondos claros y oscuros, funciona en reducción como favicon, admite uso monocromo y se aplica en el encabezado del dashboard, la pantalla de inicio de sesión, los informes exportables y los repositorios del proyecto.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.22\textwidth]{images/infraeye-logo}
+\caption{Isotipo de InfraEye}
+\label{fig:logo}
+\end{figure}
+
+La paleta de colores se organiza en tres grupos (Tabla \ref{tab:paleta-marca}). El verde menta, color base de la marca, se asocia con la eficiencia y el ahorro, y se utiliza para las acciones principales y los indicadores positivos; el navy aporta solidez técnica como fondo del dashboard; y los colores de estado comunican la severidad de las anomalías detectadas. La elección de un dashboard oscuro con acentos verdes sigue la convención estética de las herramientas de infraestructura y observabilidad, familiar para el público objetivo de administradores y equipos DevOps, mientras que el acento verde diferencia a InfraEye de las plataformas de observabilidad líderes, asociadas usualmente a paletas azules o violetas, y refuerza visualmente su posicionamiento: la plataforma no solo observa, sino que optimiza.
+
+\begin{table}[H]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|l|l|p{7.2cm}|}
+\hline
+\textbf{Color} & \textbf{Hexadecimal} & \textbf{Uso principal} \\
+\hline
+Primary 500 (verde menta) & \texttt{\#03C098} & Color base de la marca: botones, enlaces y acciones principales \\
+\hline
+Mint (menta brillante) & \texttt{\#00FFB8} & Acentos, indicadores positivos y señalizaciones \\
+\hline
+Teal 700 & \texttt{\#078279} & Variante oscura del gradiente de la marca \\
+\hline
+Navy 800 & \texttt{\#0B2E4F} & Fondo del dashboard y superficies de tarjetas \\
+\hline
+Navy 900 & \texttt{\#071F38} & Barra de navegación y pie de página \\
+\hline
+Success / Warning / Critical & \texttt{\#05F29B} / \texttt{\#FFC857} / \texttt{\#FF6B6B} & Estados de éxito, advertencia y anomalía \\
+\hline
+\end{tabular}
+\caption{Paleta de colores principal de la marca}
+\label{tab:paleta-marca}
+\end{table}
+
+La tipografía combina Inter, una sans serif de código abierto de alta legibilidad en pantalla, para la interfaz y los textos, con JetBrains Mono, una fuente monoespaciada, para métricas, números y código. Esta dupla tipográfica refuerza el carácter técnico del producto: los datos de utilización y el código Terraform generado, contenidos centrales de la propuesta, se presentan con la fuente propia de los entornos de desarrollo.
+
+La identidad visual materializa, así, la estrategia de diferenciación definida en la sección anterior: el ojo representa la detección transparente sustentada en evidencia, en contraste con las cajas negras de las soluciones existentes; los verdes comunican ahorro y eficiencia; y la estética oscura y técnica interpela directamente al público objetivo. El manual de marca completo, con la totalidad de tonos, gradientes, opacidades y ejemplos de aplicación en componentes, se publica dentro de la propia plataforma en la sección \emph{Manual de Marca} de la aplicación web, lo que garantiza la consistencia de la identidad a medida que se desarrollan nuevas interfaces.
+
 \section{Plan de negocios y evaluación económica}
 \label{sec:plan-de-negocios}
 
